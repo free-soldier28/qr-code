@@ -1,0 +1,6 @@
+{
+  "name": "QR Lens",
+  "description": "Fast QR code scanner with scan history, dark theme, localization (Russian, English, Chinese), one-click copy, and native sharing.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
