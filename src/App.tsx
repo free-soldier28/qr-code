@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { History, Moon, ScanLine, Settings, Sun } from 'lucide-react';
 import { HistoryPanel } from './components/HistoryPanel';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { ResultCard } from './components/ResultCard';
 import { ScannerPanel } from './components/ScannerPanel';
 import { SettingsPanel } from './components/SettingsPanel';
@@ -202,6 +203,8 @@ export default function App() {
           </button>
         </div>
       </header>
+
+      <OfflineIndicator dict={dict} />
 
       {/* Main Content */}
       <main className="mx-auto max-w-6xl px-4 pt-6 pb-24 sm:px-6 md:pb-12 lg:px-8 lg:pt-8">

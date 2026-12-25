@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import type { TranslationDict } from '../i18n/translations';
 import type { ScanSource } from '../types';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface ScannerPanelProps {
   dict: TranslationDict;
@@ -556,6 +557,8 @@ export function ScannerPanel({ dict, onScan, onNotify }: ScannerPanelProps) {
           onChange={handleFileChange}
           className="hidden"
         />
+
+        <PWAInstallButton dict={dict} variant="inline" />
       </div>
 
       <p className="text-xs text-slate-500 dark:text-slate-400">

@@ -125,6 +125,20 @@ export interface TranslationDict {
     clearHistoryButton: string;
     languageNames: Record<Locale, string>;
   };
+  pwa: {
+    title: string;
+    hint: string;
+    installButton: string;
+    installedLabel: string;
+    iosButton: string;
+    iosGuideTitle: string;
+    iosStep1: string;
+    iosStep2: string;
+    iosStep3: string;
+    browserHint: string;
+    offlineNotice: string;
+    close: string;
+  };
 }
 
 export const SUPPORTED_LOCALES: Locale[] = ['ru', 'en', 'zh'];
@@ -289,6 +303,20 @@ export const translations: Record<Locale, TranslationDict> = {
         zh: '简体中文',
       },
     },
+    pwa: {
+      title: 'Установка на устройство',
+      hint: 'Добавьте QR Lens на экран «Домой» для быстрого запуска и работы офлайн.',
+      installButton: 'Установить приложение',
+      installedLabel: 'Приложение уже установлено на этом устройстве.',
+      iosButton: 'Как установить на iOS',
+      iosGuideTitle: 'Установка на iPhone и iPad',
+      iosStep1: 'Нажмите кнопку «Поделиться» в нижней панели Safari.',
+      iosStep2: 'Прокрутите меню и выберите «На экран «Домой»».',
+      iosStep3: 'Нажмите «Добавить» в правом верхнем углу.',
+      browserHint: 'Чтобы установить на телефон, откройте сайт в Chrome или Safari и выберите «Добавить на главный экран».',
+      offlineNotice: 'Офлайн-режим — сканер и история доступны без сети.',
+      close: 'Закрыть',
+    },
   },
   en: {
     appName: 'QR Lens',
@@ -437,6 +465,20 @@ export const translations: Record<Locale, TranslationDict> = {
         zh: '简体中文',
       },
     },
+    pwa: {
+      title: 'Install app',
+      hint: 'Add QR Lens to your home screen for quick launch and offline access.',
+      installButton: 'Install app',
+      installedLabel: 'This app is already installed on your device.',
+      iosButton: 'Install on iOS',
+      iosGuideTitle: 'Install on iPhone or iPad',
+      iosStep1: 'Tap the Share button in the Safari toolbar.',
+      iosStep2: 'Scroll down and tap Add to Home Screen.',
+      iosStep3: 'Tap Add in the top-right corner.',
+      browserHint: 'Open this link in Chrome or Safari on your phone and choose “Add to Home Screen”.',
+      offlineNotice: 'Offline mode — scanner and saved history work without internet.',
+      close: 'Close',
+    },
   },
   zh: {
     appName: 'QR Lens',
@@ -578,6 +620,20 @@ export const translations: Record<Locale, TranslationDict> = {
         en: 'English',
         zh: '简体中文',
       },
+    },
+    pwa: {
+      title: '安装到设备',
+      hint: '将 QR Lens 添加到主屏幕，支持快速启动与离线使用。',
+      installButton: '安装应用',
+      installedLabel: '此应用已安装在当前设备上。',
+      iosButton: '在 iOS 上安装',
+      iosGuideTitle: '在 iPhone / iPad 上安装',
+      iosStep1: '点击 Safari 工具栏中的“分享”按钮。',
+      iosStep2: '向下滚动并选择“添加到主屏幕”。',
+      iosStep3: '点击右上角“添加”确认。',
+      browserHint: '在手机浏览器中打开此页面，选择“添加到主屏幕”即可安装。',
+      offlineNotice: '离线模式 — 扫描器与历史记录可无网使用。',
+      close: '关闭',
     },
   },
 };

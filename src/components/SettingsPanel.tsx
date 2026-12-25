@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Monitor, Moon, Sun, Trash2 } from 'lucide-react';
 import { SUPPORTED_LOCALES, type TranslationDict } from '../i18n/translations';
 import type { AppSettings, Locale, LocalePreference, ThemeMode } from '../types';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface SettingsPanelProps {
   settings: AppSettings;
@@ -174,6 +175,9 @@ export function SettingsPanel({
           />
         </div>
       </div>
+
+      {/* Install app (PWA) */}
+      <PWAInstallButton dict={dict} variant="card" />
 
       {/* Local storage management */}
       <div className="rounded-2xl bg-white p-5 sm:p-6 ring-1 ring-slate-200/80 dark:bg-[#14171C] dark:ring-white/10">
