@@ -1,9 +1,6 @@
 # QR Lens
 
-[![CI / CD](https://github.com/free-soldier28/qr-code/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/free-soldier28/qr-code/actions/workflows/ci-cd.yml)
-
-**Live Demo:** https://free-soldier28.github.io/qr-code/  
-**GitHub Actions:** https://github.com/free-soldier28/qr-code/actions
+**Live Demo:** https://free-soldier28.github.io/qr-code/
 
 Fast QR code scanner web app with **PWA** support, local scan history, dark/light theming, and localization in 3 languages.
 
